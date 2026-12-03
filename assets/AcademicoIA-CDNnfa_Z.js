@@ -1,0 +1,6 @@
+import{s as e}from"./index-CQOAb5Fu.js";var t=e();function n(){return(0,t.jsxs)(`div`,{className:`max-w-xl mx-auto bg-white/10 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center shadow-lg animate-[fadeIn_0.4s_ease-out]`,children:[(0,t.jsx)(`div`,{className:`w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mx-auto mb-4`,children:(0,t.jsx)(`svg`,{className:`w-8 h-8 text-slate-400`,fill:`none`,stroke:`currentColor`,viewBox:`0 0 24 24`,children:(0,t.jsx)(`path`,{strokeLinecap:`round`,strokeLinejoin:`round`,strokeWidth:1.5,d:`M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z`})})}),(0,t.jsx)(`h2`,{className:`text-xl font-bold text-white mb-2`,children:`Segmentación de Imágenes con IA`}),(0,t.jsx)(`p`,{className:`text-slate-400`,children:`Solo falta integrar`}),(0,t.jsx)(`style`,{children:`
+        @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+      `})]})}export{n as default};
