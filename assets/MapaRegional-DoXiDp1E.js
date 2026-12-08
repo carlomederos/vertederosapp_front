@@ -1,0 +1,6 @@
+import{S as e,T as t,h as n,s as r}from"./index-RMlZ1dAt.js";import{t as i}from"./MapaConcentracion-B7IC5kSt.js";var a=t(e(),1),o=r();function s(){let[e,t]=(0,a.useState)([]),[r,s]=(0,a.useState)(``);return(0,a.useEffect)(()=>{n().then(e=>t(e||[])).catch(e=>{console.error(`Error cargando reportes:`,e),s(`No se pudieron cargar los reportes. Verifica tu conexión y recarga la página.`)})},[]),(0,o.jsxs)(`div`,{className:`space-y-4 animate-[fadeIn_0.4s_ease-out]`,children:[(0,o.jsxs)(`div`,{children:[(0,o.jsx)(`h1`,{className:`text-2xl font-bold text-white`,children:`Mapa de concentración regional`}),(0,o.jsx)(`p`,{className:`text-sm text-slate-400 mt-1`,children:`Vista general de todos los municipios de la Región Valles`})]}),r&&(0,o.jsx)(`p`,{className:`text-sm text-red-300 bg-red-500/10 border border-red-500/20 rounded-xl px-4 py-3`,children:r}),(0,o.jsx)(i,{reportes:e,zoom:9}),(0,o.jsx)(`style`,{children:`
+        @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+      `})]})}export{s as default};
