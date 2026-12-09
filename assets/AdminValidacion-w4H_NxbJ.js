@@ -1,1 +1,0 @@
-export{default}from"./GestorPendientes-CnIBGRq7.js";

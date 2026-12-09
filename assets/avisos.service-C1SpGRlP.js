@@ -1,1 +1,0 @@
-import{g as e}from"./index-9thU5Bl6.js";async function t(){let{data:t}=await e.get(`/avisos`);return t?.data||[]}async function n({titulo:t,cuerpo:n,municipio_id:r,vigencia_hasta:i}){let{data:a}=await e.post(`/avisos`,{titulo:t,cuerpo:n,municipio_id:r||null,vigencia_hasta:i||null});return a?.data}async function r(t){await e.delete(`/avisos/${t}`)}export{r as n,t as r,n as t};
